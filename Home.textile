@@ -1,0 +1,7 @@
+*Ajax Requests :*
+
+"Login":https://github.com/HomamAlamier/UniversityWebProject/wiki/Login-Request
+"SignUp":https://github.com/HomamAlamier/UniversityWebProject/wiki/SignUp-Request
+"Errors":https://github.com/HomamAlamier/UniversityWebProject/wiki/Errors
+
+if you want to test GET/POST requests in the website visit the link <pre><code>[WebsiteUrl]/test/postman</code></pre>
