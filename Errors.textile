@@ -1,0 +1,18 @@
+As of errors you will receive in JSON like this :
+<pre><code>{
+   "ErrorCode": 0,
+   "ErrorMessage": [Message]
+}</code></pre>
+
+as of ErrorCodes and ErrorMessages :
++---------------------------------+
+| ErrorCode |    ErrorMessage     |
+| 0         |        Success      |
+| 1         |      BadRequest     |
+| 2         |  IncorrectRequest   |
+| 3         |    EmailNotFound    |
+| 4         |  IncorrectPassword  |
+| 5         | EmailAlreadyExists  |
+| 6         |    InvalidToken     |
+| 7         |    ExpiredToken     |
++---------------------------------+
