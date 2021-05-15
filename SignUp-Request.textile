@@ -7,4 +7,4 @@ send a POST request to the link [WebsiteURL]/mobile/api/json/signup containing t
    "Description": "[Description]"
 }</code></pre>
 
-you will recive an error code see https://github.com/HomamAlamier/UniversityWebProject/wiki/Errors
+you will recive an error code see "Errors":https://github.com/HomamAlamier/UniversityWebProject/wiki/Errors
