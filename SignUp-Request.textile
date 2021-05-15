@@ -1,0 +1,10 @@
+send a POST request to the link [WebsiteURL]/mobile/api/json/signup containing the following content as JSON :
+<pre><code>{
+   "Username": "[Username]",
+   "Password": "[Password]",
+   "Email": "[Email]",
+   "Address": "[Address]",
+   "Description": "[Description]"
+}</code></pre>
+
+you will recive an error code see https://github.com/HomamAlamier/UniversityWebProject/wiki/Errors
